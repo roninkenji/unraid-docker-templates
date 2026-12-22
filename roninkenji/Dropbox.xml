@@ -43,7 +43,7 @@ Dropbox also makes it super easy to share with others, whether you're a student 
   <Category>Cloud:</Category>
   <WebUI/>
   <TemplateURL/>
-  <Icon>https://cf.dropboxstatic.com/static/images/icons/blue_dropbox_glyph-vflJ8-C5d.png</Icon>
+  <Icon>https://raw.githubusercontent.com/roninkenji/unraid-docker-templates/master/images/dropbox-icon.png</Icon>
   <ExtraParams/>
   <Description>[b]What is Dropbox?[/b][br/]&#xD;
 "One place for all your stuff, wherever you are."[br/]&#xD;
